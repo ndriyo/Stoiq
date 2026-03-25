@@ -578,17 +578,20 @@ class StockbitExtractor {
 
   /**
    * Scrape financial data from the rendered DOM.
-   * Tries each financial statement tab in sequence.
+   * Stockbit uses <select data-cy="..."> dropdowns for report-type and period.
    */
   async _scrapeDOM(symbol) {
-    // Switch to Annual view if toggle is present
-    await this._clickIfExists([
-      'button:has-text("Annual")',
-      'button:has-text("Tahunan")',
-      '[data-value="annual"]',
-      '[aria-label*="Annual" i]',
-    ]);
-    await this._sleep(1000);
+    // Switch to Annual view — try both the new select-based UI and legacy button/link UI
+    const annualSelected = await this._selectIfExists('select[data-cy="statement-type"]', '2');
+    if (!annualSelected) {
+      await this._clickIfExists([
+        'button:has-text("Annual")',
+        'button:has-text("Tahunan")',
+        '[data-value="annual"]',
+        '[aria-label*="Annual" i]',
+      ]);
+    }
+    await this._sleep(2000); // wait for re-render
 
     const income   = {};
     const balance  = {};
@@ -596,42 +599,51 @@ class StockbitExtractor {
     let years = [];
 
     // ── Income Statement ──────────────────────────────────────────────────
-    await this._clickIfExists([
-      'button:has-text("Income Statement")',
-      'button:has-text("Laba Rugi")',
-      'a:has-text("Income")',
-      '[data-tab="income"]',
-      '[href*="income"]',
-    ]);
-    await this._sleep(1500);
+    const incomeSelected = await this._selectIfExists('select[data-cy="report-type"]', '1');
+    if (!incomeSelected) {
+      await this._clickIfExists([
+        'button:has-text("Income Statement")',
+        'button:has-text("Laba Rugi")',
+        'a:has-text("Income")',
+        '[data-tab="income"]',
+        '[href*="income"]',
+      ]);
+    }
+    await this._sleep(2000);
 
     let tableData = await this._extractCurrentTable();
     if (tableData.years.length > 0 && years.length === 0) years = tableData.years;
     Object.assign(income, mapFields(INCOME_KEYWORDS, tableData.rows));
 
     // ── Balance Sheet ─────────────────────────────────────────────────────
-    await this._clickIfExists([
-      'button:has-text("Balance Sheet")',
-      'button:has-text("Neraca")',
-      'a:has-text("Balance")',
-      '[data-tab="balance"]',
-      '[href*="balance"]',
-    ]);
-    await this._sleep(1500);
+    const balanceSelected = await this._selectIfExists('select[data-cy="report-type"]', '2');
+    if (!balanceSelected) {
+      await this._clickIfExists([
+        'button:has-text("Balance Sheet")',
+        'button:has-text("Neraca")',
+        'a:has-text("Balance")',
+        '[data-tab="balance"]',
+        '[href*="balance"]',
+      ]);
+    }
+    await this._sleep(2000);
 
     tableData = await this._extractCurrentTable();
     if (tableData.years.length > 0 && years.length === 0) years = tableData.years;
     Object.assign(balance, mapFields(BALANCE_KEYWORDS, tableData.rows));
 
     // ── Cash Flow ─────────────────────────────────────────────────────────
-    await this._clickIfExists([
-      'button:has-text("Cash Flow")',
-      'button:has-text("Arus Kas")',
-      'a:has-text("Cash Flow")',
-      '[data-tab="cashflow"]',
-      '[href*="cash"]',
-    ]);
-    await this._sleep(1500);
+    const cfSelected = await this._selectIfExists('select[data-cy="report-type"]', '3');
+    if (!cfSelected) {
+      await this._clickIfExists([
+        'button:has-text("Cash Flow")',
+        'button:has-text("Arus Kas")',
+        'a:has-text("Cash Flow")',
+        '[data-tab="cashflow"]',
+        '[href*="cash"]',
+      ]);
+    }
+    await this._sleep(2000);
 
     tableData = await this._extractCurrentTable();
     if (tableData.years.length > 0 && years.length === 0) years = tableData.years;
@@ -661,15 +673,20 @@ class StockbitExtractor {
         const headerCells = Array.from(headerRow.querySelectorAll('th, td'));
         const yearCols = headerCells.map(c => c.textContent.trim());
 
-        // Identify which column indices look like years (20xx)
+        // Extract year from headers like "2025", "Q4 2025", "FY 2025"
+        // Returns null if no year found in the header text
+        const extractYear = (t) => { const m = t.match(/(20\d{2})/); return m ? m[1] : null; };
+
+        // Identify which column indices contain a year reference
         const yearIndices = yearCols
-          .map((t, i) => (/^20\d{2}/.test(t) ? i : -1))
+          .map((t, i) => (extractYear(t) ? i : -1))
           .filter(i => i >= 0);
 
         if (yearIndices.length === 0) continue;
 
         if (result.years.length === 0) {
-          result.years = yearIndices.map(i => yearCols[i]);
+          // Use the extracted year (e.g. "2025" from "Q4 2025") as the canonical label
+          result.years = yearIndices.map(i => extractYear(yearCols[i]));
         }
 
         const bodyRows = Array.from(table.querySelectorAll('tbody tr'));
@@ -714,8 +731,9 @@ class StockbitExtractor {
         const allText = Array.from(document.querySelectorAll('[class*="header"] span, [class*="col"] span, th'));
         for (const el of allText) {
           const t = el.textContent.trim();
-          if (/^20\d{2}$/.test(t) && !result.years.includes(t)) {
-            result.years.push(t);
+          const m = t.match(/(20\d{2})/);
+          if (m && !result.years.includes(m[1])) {
+            result.years.push(m[1]);
           }
         }
       }
@@ -737,6 +755,23 @@ class StockbitExtractor {
       } catch { /* selector not found */ }
     }
     return false;
+  }
+
+  /**
+   * Select an option in a <select> element if it exists.
+   * @param {string} selector  CSS selector for the <select>
+   * @param {string} value     The option value to select
+   * @returns {boolean} true if the element was found and the option selected
+   */
+  async _selectIfExists(selector, value) {
+    try {
+      const el = await this.page.$(selector);
+      if (!el) return false;
+      await this.page.selectOption(selector, value);
+      return true;
+    } catch {
+      return false;
+    }
   }
 
   _sleep(ms) {
