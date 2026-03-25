@@ -1,0 +1,11 @@
+# Secrets
+.env
+
+# Dependencies
+node_modules/
+
+# Extraction outputs (large, generated files)
+src/stockbit-extract/output/
+
+# macOS
+.DS_Store
