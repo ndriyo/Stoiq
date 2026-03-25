@@ -1,0 +1,877 @@
+[2026-03-25 04:06:52] Gate-2 extraction starting
+[2026-03-25 04:06:52]   Total  : 202 stocks
+[2026-03-25 04:06:52]   Done   : 1 (from checkpoint)
+[2026-03-25 04:06:52]   Pending: 201
+[2026-03-25 04:06:52]   Mode   : DEBUG (visible browser)
+[2026-03-25 04:06:52]   Delay  : 3000ms between stocks
+[2026-03-25 04:06:56]   Login method: google
+  [auth] Opening Stockbit login page in browser…
+
+  ╔══════════════════════════════════════════════════════════╗
+  ║  ACTION REQUIRED — Log in to Stockbit in the browser    ║
+  ║                                                          ║
+  ║  Account: ndriyo@gmail.com                              ║
+  ║  Click "Continue with Google" and complete login.        ║
+  ║                                                          ║
+  ║  Press ENTER here once you are logged in.               ║
+  ╚══════════════════════════════════════════════════════════╝
+
+  > Press ENTER to continue:   [auth] Login confirmed. Proceeding with extraction…
+[2026-03-25 04:07:55] [2/202] Extracting BBRI (MCap: 527.425,33 B IDR)
+  [BBRI] → https://stockbit.com/symbol/BBRI/financials
+  [BBRI] DEBUG: 18 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BBRI_api_responses.json
+[2026-03-25 04:08:08]   BBRI → ok | years=18 | ROIC≈n/a | FCFm=4.0% | ND/EBITDA=n/a
+[2026-03-25 04:08:12] [4/202] Extracting DSSA (MCap: 473.504,4 B IDR)
+  [DSSA] → https://stockbit.com/symbol/DSSA/financials
+  [DSSA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/DSSA_api_responses.json
+[2026-03-25 04:08:24]   DSSA → ok | years=17 | ROIC≈25.0% | FCFm=12.5% | ND/EBITDA=n/a
+[2026-03-25 04:08:28] [6/202] Extracting TPIA (MCap: 443.371,67 B IDR)
+  [TPIA] → https://stockbit.com/symbol/TPIA/financials
+  [TPIA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/TPIA_api_responses.json
+[2026-03-25 04:08:41]   TPIA → ok | years=18 | ROIC≈-1.6% | FCFm=-29.4% | ND/EBITDA=n/a
+[2026-03-25 04:08:44] [8/202] Extracting BMRI (MCap: 441.466,67 B IDR)
+  [BMRI] → https://stockbit.com/symbol/BMRI/financials
+  [BMRI] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BMRI_api_responses.json
+[2026-03-25 04:08:57]   BMRI → ok | years=19 | ROIC≈2.9% | FCFm=121.9% | ND/EBITDA=n/a
+[2026-03-25 04:09:01] [10/202] Extracting TLKM (MCap: 302.139,76 B IDR)
+  [TLKM] → https://stockbit.com/symbol/TLKM/financials
+  [TLKM] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/TLKM_api_responses.json
+[2026-03-25 04:09:13]   TLKM → ok | years=18 | ROIC≈18.9% | FCFm=23.7% | ND/EBITDA=n/a
+[2026-03-25 04:09:13]   Progress saved (6/202 complete)
+[2026-03-25 04:09:17] [12/202] Extracting ASII (MCap: 234.804,61 B IDR)
+  [ASII] → https://stockbit.com/symbol/ASII/financials
+  [ASII] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ASII_api_responses.json
+[2026-03-25 04:09:29]   ASII → ok | years=18 | ROIC≈13.8% | FCFm=8.7% | ND/EBITDA=n/a
+[2026-03-25 04:09:33] [14/202] Extracting BBNI (MCap: 163.735,2 B IDR)
+  [BBNI] → https://stockbit.com/symbol/BBNI/financials
+  [BBNI] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BBNI_api_responses.json
+[2026-03-25 04:09:47]   BBNI → ok | years=19 | ROIC≈1.9% | FCFm=144.4% | ND/EBITDA=n/a
+[2026-03-25 04:09:50] [16/202] Extracting PANI (MCap: 144.936,2 B IDR)
+  [PANI] → https://stockbit.com/symbol/PANI/financials
+  [PANI] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/PANI_api_responses.json
+[2026-03-25 04:10:03]   PANI → ok | years=9 | ROIC≈6.5% | FCFm=-3.9% | ND/EBITDA=n/a
+[2026-03-25 04:10:07] [18/202] Extracting BRPT (MCap: 127.027,48 B IDR)
+  [BRPT] → https://stockbit.com/symbol/BRPT/financials
+  [BRPT] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BRPT_api_responses.json
+[2026-03-25 04:10:19]   BRPT → ok | years=17 | ROIC≈2.0% | FCFm=-24.8% | ND/EBITDA=n/a
+[2026-03-25 04:10:23] [20/202] Extracting CUAN (MCap: 126.471,26 B IDR)
+  [CUAN] → https://stockbit.com/symbol/CUAN/financials
+  [CUAN] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/CUAN_api_responses.json
+[2026-03-25 04:10:36]   CUAN → ok | years=4 | ROIC≈27.2% | FCFm=-18.3% | ND/EBITDA=n/a
+[2026-03-25 04:10:36]   Progress saved (11/202 complete)
+[2026-03-25 04:10:39] [22/202] Extracting UNTR (MCap: 111.904,05 B IDR)
+  [UNTR] → https://stockbit.com/symbol/UNTR/financials
+  [UNTR] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/UNTR_api_responses.json
+[2026-03-25 04:10:53]   UNTR → ok | years=18 | ROIC≈14.7% | FCFm=10.8% | ND/EBITDA=n/a
+[2026-03-25 04:10:56] [24/202] Extracting MORA (MCap: 107.355,88 B IDR)
+  [MORA] → https://stockbit.com/symbol/MORA/financials
+  [MORA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MORA_api_responses.json
+[2026-03-25 04:11:09]   MORA → ok | years=4 | ROIC≈3.6% | FCFm=35.4% | ND/EBITDA=n/a
+[2026-03-25 04:11:13] [26/202] Extracting IMPC (MCap: 99.930,74 B IDR)
+  [IMPC] → https://stockbit.com/symbol/IMPC/financials
+  [IMPC] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/IMPC_api_responses.json
+[2026-03-25 04:11:27]   IMPC → ok | years=12 | ROIC≈25.3% | FCFm=6.7% | ND/EBITDA=n/a
+[2026-03-25 04:11:30] [28/202] Extracting BRIS (MCap: 97.332,74 B IDR)
+  [BRIS] → https://stockbit.com/symbol/BRIS/financials
+  [BRIS] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BRIS_api_responses.json
+[2026-03-25 04:11:42]   BRIS → ok | years=9 | ROIC≈14.6% | FCFm=42.3% | ND/EBITDA=n/a
+[2026-03-25 04:11:46] [30/202] Extracting BRMS (MCap: 96.413,15 B IDR)
+  [BRMS] → https://stockbit.com/symbol/BRMS/financials
+  [BRMS] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BRMS_api_responses.json
+[2026-03-25 04:11:59]   BRMS → ok | years=16 | ROIC≈4.8% | FCFm=10.7% | ND/EBITDA=n/a
+[2026-03-25 04:11:59]   Progress saved (16/202 complete)
+[2026-03-25 04:12:02] [32/202] Extracting ANTM (MCap: 90.115,37 B IDR)
+  [ANTM] → https://stockbit.com/symbol/ANTM/financials
+  [ANTM] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ANTM_api_responses.json
+[2026-03-25 04:12:14]   ANTM → ok | years=17 | ROIC≈12.0% | FCFm=3.9% | ND/EBITDA=n/a
+[2026-03-25 04:12:18] [34/202] Extracting HMSP (MCap: 84.912,2 B IDR)
+  [HMSP] → https://stockbit.com/symbol/HMSP/financials
+  [HMSP] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/HMSP_api_responses.json
+[2026-03-25 04:12:31]   HMSP → ok | years=18 | ROIC≈23.3% | FCFm=n/a | ND/EBITDA=n/a
+[2026-03-25 04:12:34] [36/202] Extracting ICBP (MCap: 82.799,55 B IDR)
+  [ICBP] → https://stockbit.com/symbol/ICBP/financials
+  [ICBP] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ICBP_api_responses.json
+[2026-03-25 04:12:47]   ICBP → ok | years=18 | ROIC≈7.9% | FCFm=14.2% | ND/EBITDA=n/a
+[2026-03-25 04:12:50] [38/202] Extracting MDKA (MCap: 81.005,58 B IDR)
+  [MDKA] → https://stockbit.com/symbol/MDKA/financials
+  [MDKA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MDKA_api_responses.json
+[2026-03-25 04:13:02]   MDKA → ok | years=12 | ROIC≈0.3% | FCFm=-9.5% | ND/EBITDA=n/a
+[2026-03-25 04:13:06] [40/202] Extracting ADMR (MCap: 80.333,78 B IDR)
+  [ADMR] → https://stockbit.com/symbol/ADMR/financials
+  [ADMR] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ADMR_api_responses.json
+[2026-03-25 04:13:19]   ADMR → ok | years=8 | ROIC≈15.4% | FCFm=-48.6% | ND/EBITDA=n/a
+[2026-03-25 04:13:19]   Progress saved (21/202 complete)
+[2026-03-25 04:13:23] [42/202] Extracting BUMI (MCap: 76.495,09 B IDR)
+  [BUMI] → https://stockbit.com/symbol/BUMI/financials
+  [BUMI] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BUMI_api_responses.json
+[2026-03-25 04:13:36]   BUMI → ok | years=17 | ROIC≈3.1% | FCFm=-1.6% | ND/EBITDA=n/a
+[2026-03-25 04:13:39] [44/202] Extracting UNVR (MCap: 76.300 B IDR)
+  [UNVR] → https://stockbit.com/symbol/UNVR/financials
+  [UNVR] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/UNVR_api_responses.json
+[2026-03-25 04:13:51]   UNVR → ok | years=18 | ROIC≈79.0% | FCFm=15.4% | ND/EBITDA=n/a
+[2026-03-25 04:13:55] [46/202] Extracting ADRO (MCap: 72.004,74 B IDR)
+  [ADRO] → https://stockbit.com/symbol/ADRO/financials
+  [ADRO] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ADRO_api_responses.json
+[2026-03-25 04:14:07]   ADRO → ok | years=18 | ROIC≈9.8% | FCFm=-10.5% | ND/EBITDA=n/a
+[2026-03-25 04:14:10] [48/202] Extracting ISAT (MCap: 69.339,24 B IDR)
+  [ISAT] → https://stockbit.com/symbol/ISAT/financials
+  [ISAT] DEBUG: 18 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ISAT_api_responses.json
+[2026-03-25 04:14:23]   ISAT → ok | years=18 | ROIC≈13.8% | FCFm=16.3% | ND/EBITDA=n/a
+[2026-03-25 04:14:27] [50/202] Extracting CPIN (MCap: 65.100,06 B IDR)
+  [CPIN] → https://stockbit.com/symbol/CPIN/financials
+  [CPIN] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/CPIN_api_responses.json
+[2026-03-25 04:14:40]   CPIN → ok | years=18 | ROIC≈16.5% | FCFm=5.8% | ND/EBITDA=n/a
+[2026-03-25 04:14:40]   Progress saved (26/202 complete)
+[2026-03-25 04:14:43] [52/202] Extracting AMRT (MCap: 60.002,9 B IDR)
+  [AMRT] → https://stockbit.com/symbol/AMRT/financials
+  [AMRT] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/AMRT_api_responses.json
+[2026-03-25 04:14:56]   AMRT → ok | years=17 | ROIC≈18.2% | FCFm=n/a | ND/EBITDA=n/a
+[2026-03-25 04:14:59] [54/202] Extracting INCO (MCap: 58.759,3 B IDR)
+  [INCO] → https://stockbit.com/symbol/INCO/financials
+  [INCO] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/INCO_api_responses.json
+[2026-03-25 04:15:11]   INCO → ok | years=18 | ROIC≈2.7% | FCFm=-25.4% | ND/EBITDA=n/a
+[2026-03-25 04:15:14] [56/202] Extracting TCPI (MCap: 58.500 B IDR)
+  [TCPI] → https://stockbit.com/symbol/TCPI/financials
+  [TCPI] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/TCPI_api_responses.json
+[2026-03-25 04:15:27]   TCPI → ok | years=8 | ROIC≈4.2% | FCFm=4.3% | ND/EBITDA=n/a
+[2026-03-25 04:15:31] [58/202] Extracting EXCL (MCap: 53.871,59 B IDR)
+  [EXCL] → https://stockbit.com/symbol/EXCL/financials
+  [EXCL] DEBUG: 21 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/EXCL_api_responses.json
+[2026-03-25 04:15:43]   EXCL → ok | years=20 | ROIC≈-14.3% | FCFm=19.3% | ND/EBITDA=n/a
+[2026-03-25 04:15:47] [60/202] Extracting INDF (MCap: 52.463,05 B IDR)
+  [INDF] → https://stockbit.com/symbol/INDF/financials
+  [INDF] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/INDF_api_responses.json
+[2026-03-25 04:16:00]   INDF → ok | years=17 | ROIC≈12.0% | FCFm=10.4% | ND/EBITDA=n/a
+[2026-03-25 04:16:00]   Progress saved (31/202 complete)
+[2026-03-25 04:16:03] [62/202] Extracting INKP (MCap: 51.974,34 B IDR)
+  [INKP] → https://stockbit.com/symbol/INKP/financials
+  [INKP] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/INKP_api_responses.json
+[2026-03-25 04:16:16]   INKP → ok | years=18 | ROIC≈5.7% | FCFm=1.1% | ND/EBITDA=n/a
+[2026-03-25 04:16:19] [64/202] Extracting EMTK (MCap: 48.834,03 B IDR)
+  [EMTK] → https://stockbit.com/symbol/EMTK/financials
+  [EMTK] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/EMTK_api_responses.json
+[2026-03-25 04:16:31]   EMTK → ok | years=17 | ROIC≈4.6% | FCFm=7.5% | ND/EBITDA=n/a
+[2026-03-25 04:16:34] [66/202] Extracting PGAS (MCap: 48.361,81 B IDR)
+  [PGAS] → https://stockbit.com/symbol/PGAS/financials
+  [PGAS] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/PGAS_api_responses.json
+[2026-03-25 04:16:47]   PGAS → ok | years=18 | ROIC≈9.6% | FCFm=14.1% | ND/EBITDA=n/a
+[2026-03-25 04:16:50] [68/202] Extracting KLBF (MCap: 46.111,19 B IDR)
+  [KLBF] → https://stockbit.com/symbol/KLBF/financials
+  [KLBF] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/KLBF_api_responses.json
+[2026-03-25 04:17:03]   KLBF → ok | years=17 | ROIC≈13.2% | FCFm=11.9% | ND/EBITDA=n/a
+[2026-03-25 04:17:07] [70/202] Extracting MEDC (MCap: 45.245,22 B IDR)
+  [MEDC] → https://stockbit.com/symbol/MEDC/financials
+  [MEDC] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MEDC_api_responses.json
+[2026-03-25 04:17:20]   MEDC → ok | years=17 | ROIC≈16.2% | FCFm=49.8% | ND/EBITDA=n/a
+[2026-03-25 04:17:20]   Progress saved (36/202 complete)
+[2026-03-25 04:17:23] [72/202] Extracting BNGA (MCap: 44.878,84 B IDR)
+  [BNGA] → https://stockbit.com/symbol/BNGA/financials
+  [BNGA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BNGA_api_responses.json
+[2026-03-25 04:17:35]   BNGA → ok | years=19 | ROIC≈2.5% | FCFm=15.2% | ND/EBITDA=n/a
+[2026-03-25 04:17:39] [74/202] Extracting MTEL (MCap: 44.704,43 B IDR)
+  [MTEL] → https://stockbit.com/symbol/MTEL/financials
+  [MTEL] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MTEL_api_responses.json
+[2026-03-25 04:17:54]   MTEL → ok | years=7 | ROIC≈6.3% | FCFm=40.3% | ND/EBITDA=n/a
+[2026-03-25 04:17:57] [76/202] Extracting PTRO (MCap: 43.571,74 B IDR)
+  [PTRO] → https://stockbit.com/symbol/PTRO/financials
+  [PTRO] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/PTRO_api_responses.json
+[2026-03-25 04:18:11]   PTRO → ok | years=18 | ROIC≈8.3% | FCFm=n/a | ND/EBITDA=n/a
+[2026-03-25 04:18:15] [78/202] Extracting MYOR (MCap: 41.140,01 B IDR)
+  [MYOR] → https://stockbit.com/symbol/MYOR/financials
+  [MYOR] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MYOR_api_responses.json
+[2026-03-25 04:18:27]   MYOR → ok | years=18 | ROIC≈13.1% | FCFm=7.0% | ND/EBITDA=n/a
+[2026-03-25 04:18:31] [80/202] Extracting FILM (MCap: 39.304,12 B IDR)
+  [FILM] → https://stockbit.com/symbol/FILM/financials
+  [FILM] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/FILM_api_responses.json
+[2026-03-25 04:18:43]   FILM → ok | years=8 | ROIC≈0.8% | FCFm=-32.3% | ND/EBITDA=n/a
+[2026-03-25 04:18:43]   Progress saved (41/202 complete)
+[2026-03-25 04:18:47] [82/202] Extracting ENRG (MCap: 37.016,45 B IDR)
+  [ENRG] → https://stockbit.com/symbol/ENRG/financials
+  [ENRG] DEBUG: 21 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ENRG_api_responses.json
+[2026-03-25 04:19:02]   ENRG → ok | years=18 | ROIC≈11.1% | FCFm=66.2% | ND/EBITDA=n/a
+[2026-03-25 04:19:05] [84/202] Extracting TBIG (MCap: 36.704,34 B IDR)
+  [TBIG] → https://stockbit.com/symbol/TBIG/financials
+  [TBIG] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/TBIG_api_responses.json
+[2026-03-25 04:19:18]   TBIG → ok | years=16 | ROIC≈6.2% | FCFm=43.8% | ND/EBITDA=n/a
+[2026-03-25 04:19:21] [86/202] Extracting SILO (MCap: 35.116,54 B IDR)
+  [SILO] → https://stockbit.com/symbol/SILO/financials
+  [SILO] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/SILO_api_responses.json
+[2026-03-25 04:19:34]   SILO → ok | years=13 | ROIC≈10.9% | FCFm=6.7% | ND/EBITDA=n/a
+[2026-03-25 04:19:38] [88/202] Extracting PTBA (MCap: 33.525,12 B IDR)
+  [PTBA] → https://stockbit.com/symbol/PTBA/financials
+  [PTBA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/PTBA_api_responses.json
+[2026-03-25 04:19:52]   PTBA → ok | years=17 | ROIC≈22.7% | FCFm=8.9% | ND/EBITDA=n/a
+[2026-03-25 04:19:55] [90/202] Extracting NISP (MCap: 33.385,41 B IDR)
+  [NISP] → https://stockbit.com/symbol/NISP/financials
+  [NISP] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/NISP_api_responses.json
+[2026-03-25 04:20:08]   NISP → ok | years=19 | ROIC≈2.4% | FCFm=154.3% | ND/EBITDA=n/a
+[2026-03-25 04:20:08]   Progress saved (46/202 complete)
+[2026-03-25 04:20:12] [92/202] Extracting RISE (MCap: 33.369,12 B IDR)
+  [RISE] → https://stockbit.com/symbol/RISE/financials
+  [RISE] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/RISE_api_responses.json
+[2026-03-25 04:20:24]   RISE → ok | years=8 | ROIC≈1.3% | FCFm=6.2% | ND/EBITDA=n/a
+[2026-03-25 04:20:28] [94/202] Extracting ITMG (MCap: 31.637,9 B IDR)
+  [ITMG] → https://stockbit.com/symbol/ITMG/financials
+  [ITMG] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ITMG_api_responses.json
+[2026-03-25 04:20:40]   ITMG → ok | years=18 | ROIC≈10.2% | FCFm=11.0% | ND/EBITDA=n/a
+[2026-03-25 04:20:44] [96/202] Extracting MSIN (MCap: 30.095,38 B IDR)
+  [MSIN] → https://stockbit.com/symbol/MSIN/financials
+  [MSIN] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MSIN_api_responses.json
+[2026-03-25 04:20:56]   MSIN → ok | years=8 | ROIC≈6.0% | FCFm=12.6% | ND/EBITDA=n/a
+[2026-03-25 04:21:00] [98/202] Extracting MIKA (MCap: 28.927,56 B IDR)
+  [MIKA] → https://stockbit.com/symbol/MIKA/financials
+  [MIKA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MIKA_api_responses.json
+[2026-03-25 04:21:13]   MIKA → ok | years=12 | ROIC≈16.7% | FCFm=23.2% | ND/EBITDA=n/a
+[2026-03-25 04:21:17] [100/202] Extracting GIAA (MCap: 28.496,42 B IDR)
+  [GIAA] → https://stockbit.com/symbol/GIAA/financials
+  [GIAA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/GIAA_api_responses.json
+[2026-03-25 04:21:29]   GIAA → ok | years=17 | ROIC≈-41.1% | FCFm=n/a | ND/EBITDA=n/a
+[2026-03-25 04:21:29]   Progress saved (51/202 complete)
+[2026-03-25 04:21:33] [102/202] Extracting TOWR (MCap: 28.248,89 B IDR)
+  [TOWR] → https://stockbit.com/symbol/TOWR/financials
+  [TOWR] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/TOWR_api_responses.json
+[2026-03-25 04:21:47]   TOWR → ok | years=18 | ROIC≈13.6% | FCFm=53.0% | ND/EBITDA=n/a
+[2026-03-25 04:21:50] [104/202] Extracting TKIM (MCap: 28.174,67 B IDR)
+  [TKIM] → https://stockbit.com/symbol/TKIM/financials
+  [TKIM] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/TKIM_api_responses.json
+[2026-03-25 04:22:02]   TKIM → ok | years=18 | ROIC≈9.3% | FCFm=3.0% | ND/EBITDA=n/a
+[2026-03-25 04:22:06] [106/202] Extracting GGRM (MCap: 26.937,23 B IDR)
+  [GGRM] → https://stockbit.com/symbol/GGRM/financials
+  [GGRM] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/GGRM_api_responses.json
+[2026-03-25 04:22:19]   GGRM → ok | years=17 | ROIC≈1.6% | FCFm=3.4% | ND/EBITDA=n/a
+[2026-03-25 04:22:23] [108/202] Extracting JPFA (MCap: 26.267,53 B IDR)
+  [JPFA] → https://stockbit.com/symbol/JPFA/financials
+  [JPFA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/JPFA_api_responses.json
+[2026-03-25 04:22:36]   JPFA → ok | years=18 | ROIC≈21.4% | FCFm=4.2% | ND/EBITDA=n/a
+[2026-03-25 04:22:39] [110/202] Extracting AKRA (MCap: 25.392,95 B IDR)
+  [AKRA] → https://stockbit.com/symbol/AKRA/financials
+  [AKRA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/AKRA_api_responses.json
+[2026-03-25 04:22:52]   AKRA → ok | years=19 | ROIC≈18.1% | FCFm=6.2% | ND/EBITDA=n/a
+[2026-03-25 04:22:52]   Progress saved (56/202 complete)
+[2026-03-25 04:22:55] [112/202] Extracting TINS (MCap: 24.726,54 B IDR)
+  [TINS] → https://stockbit.com/symbol/TINS/financials
+  [TINS] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/TINS_api_responses.json
+[2026-03-25 04:23:08]   TINS → ok | years=17 | ROIC≈15.9% | FCFm=20.3% | ND/EBITDA=n/a
+[2026-03-25 04:23:11] [114/202] Extracting BDMN (MCap: 24.531,62 B IDR)
+  [BDMN] → https://stockbit.com/symbol/BDMN/financials
+  [BDMN] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BDMN_api_responses.json
+[2026-03-25 04:23:25]   BDMN → ok | years=19 | ROIC≈1.9% | FCFm=45.1% | ND/EBITDA=n/a
+[2026-03-25 04:23:28] [116/202] Extracting AVIA (MCap: 24.161,89 B IDR)
+  [AVIA] → https://stockbit.com/symbol/AVIA/financials
+  [AVIA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/AVIA_api_responses.json
+[2026-03-25 04:23:41]   AVIA → ok | years=8 | ROIC≈18.3% | FCFm=16.3% | ND/EBITDA=n/a
+[2026-03-25 04:23:44] [118/202] Extracting PNBN (MCap: 23.726,33 B IDR)
+  [PNBN] → https://stockbit.com/symbol/PNBN/financials
+  [PNBN] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/PNBN_api_responses.json
+[2026-03-25 04:23:57]   PNBN → ok | years=18 | ROIC≈1.5% | FCFm=-13.9% | ND/EBITDA=n/a
+[2026-03-25 04:24:00] [120/202] Extracting BUVA (MCap: 23.263,12 B IDR)
+  [BUVA] → https://stockbit.com/symbol/BUVA/financials
+  [BUVA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BUVA_api_responses.json
+[2026-03-25 04:24:12]   BUVA → ok | years=17 | ROIC≈4.9% | FCFm=13.0% | ND/EBITDA=n/a
+[2026-03-25 04:24:12]   Progress saved (61/202 complete)
+[2026-03-25 04:24:16] [122/202] Extracting JSMR (MCap: 22.499,4 B IDR)
+  [JSMR] → https://stockbit.com/symbol/JSMR/financials
+  [JSMR] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/JSMR_api_responses.json
+[2026-03-25 04:24:29]   JSMR → ok | years=18 | ROIC≈7.4% | FCFm=18.5% | ND/EBITDA=n/a
+[2026-03-25 04:24:32] [124/202] Extracting SRTG (MCap: 22.314,15 B IDR)
+  [SRTG] → https://stockbit.com/symbol/SRTG/financials
+  [SRTG] DEBUG: 21 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/SRTG_api_responses.json
+[2026-03-25 04:24:45]   SRTG → ok | years=14 | ROIC≈12.4% | FCFm=33.2% | ND/EBITDA=n/a
+[2026-03-25 04:24:48] [126/202] Extracting MKPI (MCap: 22.092,92 B IDR)
+  [MKPI] → https://stockbit.com/symbol/MKPI/financials
+  [MKPI] DEBUG: 21 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MKPI_api_responses.json
+[2026-03-25 04:25:01]   MKPI → ok | years=12 | ROIC≈13.4% | FCFm=52.5% | ND/EBITDA=n/a
+[2026-03-25 04:25:05] [128/202] Extracting HEAL (MCap: 20.359,88 B IDR)
+  [HEAL] → https://stockbit.com/symbol/HEAL/financials
+  [HEAL] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/HEAL_api_responses.json
+[2026-03-25 04:25:17]   HEAL → ok | years=8 | ROIC≈11.6% | FCFm=-8.9% | ND/EBITDA=n/a
+[2026-03-25 04:25:21] [130/202] Extracting BNBR (MCap: 20.289,77 B IDR)
+  [BNBR] → https://stockbit.com/symbol/BNBR/financials
+  [BNBR] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BNBR_api_responses.json
+[2026-03-25 04:25:34]   BNBR → ok | years=18 | ROIC≈7.7% | FCFm=n/a | ND/EBITDA=n/a
+[2026-03-25 04:25:34]   Progress saved (66/202 complete)
+[2026-03-25 04:25:37] [132/202] Extracting SCMA (MCap: 19.972,05 B IDR)
+  [SCMA] → https://stockbit.com/symbol/SCMA/financials
+  [SCMA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/SCMA_api_responses.json
+[2026-03-25 04:25:50]   SCMA → ok | years=17 | ROIC≈5.8% | FCFm=11.5% | ND/EBITDA=n/a
+[2026-03-25 04:25:53] [134/202] Extracting INTP (MCap: 19.335,82 B IDR)
+  [INTP] → https://stockbit.com/symbol/INTP/financials
+  [INTP] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/INTP_api_responses.json
+[2026-03-25 04:26:06]   INTP → ok | years=17 | ROIC≈9.1% | FCFm=14.9% | ND/EBITDA=n/a
+[2026-03-25 04:26:09] [136/202] Extracting ARTO (MCap: 19.197,94 B IDR)
+  [ARTO] → https://stockbit.com/symbol/ARTO/financials
+  [ARTO] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ARTO_api_responses.json
+[2026-03-25 04:26:22]   ARTO → ok | years=12 | ROIC≈0.8% | FCFm=52.7% | ND/EBITDA=n/a
+[2026-03-25 04:26:25] [138/202] Extracting INDY (MCap: 18.391,98 B IDR)
+  [INDY] → https://stockbit.com/symbol/INDY/financials
+  [INDY] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/INDY_api_responses.json
+[2026-03-25 04:26:38]   INDY → ok | years=17 | ROIC≈1.8% | FCFm=-6.0% | ND/EBITDA=n/a
+[2026-03-25 04:26:41] [140/202] Extracting MAPI (MCap: 18.343 B IDR)
+  [MAPI] → https://stockbit.com/symbol/MAPI/financials
+  [MAPI] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MAPI_api_responses.json
+[2026-03-25 04:26:55]   MAPI → ok | years=17 | ROIC≈14.9% | FCFm=11.3% | ND/EBITDA=n/a
+[2026-03-25 04:26:55]   Progress saved (71/202 complete)
+[2026-03-25 04:26:59] [142/202] Extracting BBTN (MCap: 17.823,74 B IDR)
+  [BBTN] → https://stockbit.com/symbol/BBTN/financials
+  [BBTN] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BBTN_api_responses.json
+[2026-03-25 04:27:12]   BBTN → ok | years=18 | ROIC≈1.0% | FCFm=61.8% | ND/EBITDA=n/a
+[2026-03-25 04:27:16] [144/202] Extracting MAPA (MCap: 17.672,48 B IDR)
+  [MAPA] → https://stockbit.com/symbol/MAPA/financials
+  [MAPA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MAPA_api_responses.json
+[2026-03-25 04:27:30]   MAPA → ok | years=8 | ROIC≈18.8% | FCFm=11.2% | ND/EBITDA=n/a
+[2026-03-25 04:27:33] [146/202] Extracting SMGR (MCap: 17.013,88 B IDR)
+  [SMGR] → https://stockbit.com/symbol/SMGR/financials
+  [SMGR] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/SMGR_api_responses.json
+[2026-03-25 04:27:46]   SMGR → ok | years=17 | ROIC≈1.6% | FCFm=7.7% | ND/EBITDA=n/a
+[2026-03-25 04:27:49] [148/202] Extracting BKSL (MCap: 16.938,6 B IDR)
+  [BKSL] → https://stockbit.com/symbol/BKSL/financials
+  [BKSL] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BKSL_api_responses.json
+[2026-03-25 04:28:02]   BKSL → ok | years=17 | ROIC≈0.1% | FCFm=43.1% | ND/EBITDA=n/a
+[2026-03-25 04:28:05] [150/202] Extracting JARR (MCap: 16.845,96 B IDR)
+  [JARR] → https://stockbit.com/symbol/JARR/financials
+  [JARR] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/JARR_api_responses.json
+[2026-03-25 04:28:17]   JARR → ok | years=4 | ROIC≈15.3% | FCFm=6.5% | ND/EBITDA=n/a
+[2026-03-25 04:28:17]   Progress saved (76/202 complete)
+[2026-03-25 04:28:21] [152/202] Extracting CITA (MCap: 16.435,5 B IDR)
+  [CITA] → https://stockbit.com/symbol/CITA/financials
+  [CITA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/CITA_api_responses.json
+[2026-03-25 04:28:33]   CITA → ok | years=12 | ROIC≈32.7% | FCFm=7.9% | ND/EBITDA=n/a
+[2026-03-25 04:28:37] [154/202] Extracting ULTJ (MCap: 16.377,13 B IDR)
+  [ULTJ] → https://stockbit.com/symbol/ULTJ/financials
+  [ULTJ] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ULTJ_api_responses.json
+[2026-03-25 04:28:49]   ULTJ → ok | years=18 | ROIC≈16.6% | FCFm=14.5% | ND/EBITDA=n/a
+[2026-03-25 04:28:53] [156/202] Extracting PWON (MCap: 16.085,31 B IDR)
+  [PWON] → https://stockbit.com/symbol/PWON/financials
+  [PWON] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/PWON_api_responses.json
+[2026-03-25 04:29:06]   PWON → ok | years=17 | ROIC≈9.8% | FCFm=44.6% | ND/EBITDA=n/a
+[2026-03-25 04:29:09] [158/202] Extracting DEWA (MCap: 16.030,85 B IDR)
+  [DEWA] → https://stockbit.com/symbol/DEWA/financials
+  [DEWA] DEBUG: 18 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/DEWA_api_responses.json
+[2026-03-25 04:29:21]   DEWA → ok | years=17 | ROIC≈0.5% | FCFm=-13.6% | ND/EBITDA=n/a
+[2026-03-25 04:29:25] [160/202] Extracting BSDE (MCap: 15.560,95 B IDR)
+  [BSDE] → https://stockbit.com/symbol/BSDE/financials
+  [BSDE] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BSDE_api_responses.json
+[2026-03-25 04:29:41]   BSDE → ok | years=18 | ROIC≈5.1% | FCFm=-8.2% | ND/EBITDA=n/a
+[2026-03-25 04:29:41]   Progress saved (81/202 complete)
+[2026-03-25 04:29:45] [162/202] Extracting SIDO (MCap: 15.150 B IDR)
+  [SIDO] → https://stockbit.com/symbol/SIDO/financials
+  [SIDO] DEBUG: 20 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/SIDO_api_responses.json
+[2026-03-25 04:29:58]   SIDO → ok | years=14 | ROIC≈39.4% | FCFm=29.7% | ND/EBITDA=n/a
+[2026-03-25 04:30:01] [164/202] Extracting DSNG (MCap: 14.680,78 B IDR)
+  [DSNG] → https://stockbit.com/symbol/DSNG/financials
+  [DSNG] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/DSNG_api_responses.json
+[2026-03-25 04:30:14]   DSNG → ok | years=13 | ROIC≈11.5% | FCFm=11.6% | ND/EBITDA=n/a
+[2026-03-25 04:30:17] [166/202] Extracting RAJA (MCap: 14.414,35 B IDR)
+  [RAJA] → https://stockbit.com/symbol/RAJA/financials
+  [RAJA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/RAJA_api_responses.json
+[2026-03-25 04:30:30]   RAJA → ok | years=17 | ROIC≈16.9% | FCFm=14.8% | ND/EBITDA=n/a
+[2026-03-25 04:30:34] [168/202] Extracting SMAR (MCap: 14.246,08 B IDR)
+  [SMAR] → https://stockbit.com/symbol/SMAR/financials
+  [SMAR] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/SMAR_api_responses.json
+[2026-03-25 04:30:47]   SMAR → ok | years=18 | ROIC≈11.0% | FCFm=6.6% | ND/EBITDA=n/a
+[2026-03-25 04:30:51] [170/202] Extracting PSAB (MCap: 14.023,8 B IDR)
+  [PSAB] → https://stockbit.com/symbol/PSAB/financials
+  [PSAB] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/PSAB_api_responses.json
+[2026-03-25 04:31:03]   PSAB → ok | years=17 | ROIC≈4.1% | FCFm=28.8% | ND/EBITDA=n/a
+[2026-03-25 04:31:03]   Progress saved (86/202 complete)
+[2026-03-25 04:31:06] [172/202] Extracting AALI (MCap: 13.857,76 B IDR)
+  [AALI] → https://stockbit.com/symbol/AALI/financials
+  [AALI] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/AALI_api_responses.json
+[2026-03-25 04:31:19]   AALI → no_data: Could not extract financial data — page structure may have changed or login/Pro required.
+[2026-03-25 04:31:22] [174/202] Extracting HRUM (MCap: 13.450,51 B IDR)
+  [HRUM] → https://stockbit.com/symbol/HRUM/financials
+  [HRUM] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/HRUM_api_responses.json
+[2026-03-25 04:31:36]   HRUM → ok | years=16 | ROIC≈4.4% | FCFm=2.3% | ND/EBITDA=n/a
+[2026-03-25 04:31:39] [176/202] Extracting STAA (MCap: 13.029,53 B IDR)
+  [STAA] → https://stockbit.com/symbol/STAA/financials
+  [STAA] DEBUG: 21 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/STAA_api_responses.json
+[2026-03-25 04:31:53]   STAA → ok | years=6 | ROIC≈26.1% | FCFm=12.6% | ND/EBITDA=n/a
+[2026-03-25 04:31:56] [178/202] Extracting SSMS (MCap: 13.001,62 B IDR)
+  [SSMS] → https://stockbit.com/symbol/SSMS/financials
+  [SSMS] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/SSMS_api_responses.json
+[2026-03-25 04:32:09]   SSMS → ok | years=13 | ROIC≈29.2% | FCFm=3.6% | ND/EBITDA=n/a
+[2026-03-25 04:32:12] [180/202] Extracting ESSA (MCap: 12.747,96 B IDR)
+  [ESSA] → https://stockbit.com/symbol/ESSA/financials
+  [ESSA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ESSA_api_responses.json
+[2026-03-25 04:32:25]   ESSA → ok | years=16 | ROIC≈9.4% | FCFm=33.9% | ND/EBITDA=n/a
+[2026-03-25 04:32:25]   Progress saved (91/202 complete)
+[2026-03-25 04:32:28] [182/202] Extracting CTRA (MCap: 12.696,95 B IDR)
+  [CTRA] → https://stockbit.com/symbol/CTRA/financials
+  [CTRA] DEBUG: 21 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/CTRA_api_responses.json
+[2026-03-25 04:32:41]   CTRA → ok | years=17 | ROIC≈9.5% | FCFm=22.9% | ND/EBITDA=n/a
+[2026-03-25 04:32:45] [184/202] Extracting BIPI (MCap: 12.423,49 B IDR)
+  [BIPI] → https://stockbit.com/symbol/BIPI/financials
+  [BIPI] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BIPI_api_responses.json
+[2026-03-25 04:32:58]   BIPI → ok | years=17 | ROIC≈1.8% | FCFm=-2.3% | ND/EBITDA=n/a
+[2026-03-25 04:33:02] [186/202] Extracting CMNT (MCap: 12.415,99 B IDR)
+  [CMNT] → https://stockbit.com/symbol/CMNT/financials
+  [CMNT] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/CMNT_api_responses.json
+[2026-03-25 04:33:14]   CMNT → ok | years=7 | ROIC≈-22.3% | FCFm=21.7% | ND/EBITDA=n/a
+[2026-03-25 04:33:17] [188/202] Extracting AUTO (MCap: 12.338,52 B IDR)
+  [AUTO] → https://stockbit.com/symbol/AUTO/financials
+  [AUTO] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/AUTO_api_responses.json
+[2026-03-25 04:33:30]   AUTO → ok | years=18 | ROIC≈13.8% | FCFm=7.2% | ND/EBITDA=n/a
+[2026-03-25 04:33:34] [190/202] Extracting BBKP (MCap: 11.649,03 B IDR)
+  [BBKP] → https://stockbit.com/symbol/BBKP/financials
+  [BBKP] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BBKP_api_responses.json
+[2026-03-25 04:33:47]   BBKP → ok | years=19 | ROIC≈-12.1% | FCFm=-137.5% | ND/EBITDA=n/a
+[2026-03-25 04:33:47]   Progress saved (96/202 complete)
+[2026-03-25 04:33:51] [192/202] Extracting MLBI (MCap: 11.641,17 B IDR)
+  [MLBI] → https://stockbit.com/symbol/MLBI/financials
+  [MLBI] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MLBI_api_responses.json
+[2026-03-25 04:34:05]   MLBI → ok | years=13 | ROIC≈87.2% | FCFm=34.0% | ND/EBITDA=n/a
+[2026-03-25 04:34:08] [194/202] Extracting HRTA (MCap: 11.559,21 B IDR)
+  [HRTA] → https://stockbit.com/symbol/HRTA/financials
+  [HRTA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/HRTA_api_responses.json
+[2026-03-25 04:34:20]   HRTA → ok | years=9 | ROIC≈13.7% | FCFm=-3.3% | ND/EBITDA=n/a
+[2026-03-25 04:34:24] [196/202] Extracting TSPC (MCap: 11.274,66 B IDR)
+  [TSPC] → https://stockbit.com/symbol/TSPC/financials
+  [TSPC] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/TSPC_api_responses.json
+[2026-03-25 04:34:36]   TSPC → ok | years=17 | ROIC≈16.9% | FCFm=9.7% | ND/EBITDA=n/a
+[2026-03-25 04:34:40] [198/202] Extracting BFIN (MCap: 10.828,36 B IDR)
+  [BFIN] → https://stockbit.com/symbol/BFIN/financials
+  [BFIN] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BFIN_api_responses.json
+[2026-03-25 04:34:52]   BFIN → ok | years=18 | ROIC≈14.8% | FCFm=20.4% | ND/EBITDA=n/a
+[2026-03-25 04:34:56] [200/202] Extracting WIFI (MCap: 10.617,1 B IDR)
+  [WIFI] → https://stockbit.com/symbol/WIFI/financials
+  [WIFI] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/WIFI_api_responses.json
+[2026-03-25 04:35:09]   WIFI → ok | years=8 | ROIC≈16.2% | FCFm=-111.5% | ND/EBITDA=n/a
+[2026-03-25 04:35:09]   Progress saved (101/202 complete)
+[2026-03-25 04:35:13] [202/202] Extracting AGII (MCap: 10.426,64 B IDR)
+  [AGII] → https://stockbit.com/symbol/AGII/financials
+  [AGII] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/AGII_api_responses.json
+[2026-03-25 04:35:25]   AGII → ok | years=10 | ROIC≈2.4% | FCFm=-8.0% | ND/EBITDA=n/a
+[2026-03-25 04:35:29] [204/202] Extracting BSSR (MCap: 10.413,67 B IDR)
+  [BSSR] → https://stockbit.com/symbol/BSSR/financials
+  [BSSR] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BSSR_api_responses.json
+[2026-03-25 04:35:44]   BSSR → ok | years=14 | ROIC≈49.8% | FCFm=13.4% | ND/EBITDA=n/a
+[2026-03-25 04:35:47] [206/202] Extracting ELPI (MCap: 10.376,8 B IDR)
+  [ELPI] → https://stockbit.com/symbol/ELPI/financials
+  [ELPI] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ELPI_api_responses.json
+[2026-03-25 04:36:00]   ELPI → ok | years=7 | ROIC≈7.7% | FCFm=3.7% | ND/EBITDA=n/a
+[2026-03-25 04:36:03] [208/202] Extracting SMSM (MCap: 10.106,48 B IDR)
+  [SMSM] → https://stockbit.com/symbol/SMSM/financials
+  [SMSM] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/SMSM_api_responses.json
+[2026-03-25 04:36:16]   SMSM → ok | years=19 | ROIC≈28.3% | FCFm=18.5% | ND/EBITDA=n/a
+[2026-03-25 04:36:20] [210/202] Extracting KPIG (MCap: 9.786,04 B IDR)
+  [KPIG] → https://stockbit.com/symbol/KPIG/financials
+  [KPIG] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/KPIG_api_responses.json
+[2026-03-25 04:36:32]   KPIG → ok | years=17 | ROIC≈2.4% | FCFm=-40.6% | ND/EBITDA=n/a
+[2026-03-25 04:36:32]   Progress saved (106/202 complete)
+[2026-03-25 04:36:36] [212/202] Extracting CLEO (MCap: 9.648 B IDR)
+  [CLEO] → https://stockbit.com/symbol/CLEO/financials
+  [CLEO] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/CLEO_api_responses.json
+[2026-03-25 04:36:48]   CLEO → ok | years=10 | ROIC≈24.6% | FCFm=2.1% | ND/EBITDA=n/a
+[2026-03-25 04:36:52] [214/202] Extracting MIDI (MCap: 9.228,14 B IDR)
+  [MIDI] → https://stockbit.com/symbol/MIDI/financials
+  [MIDI] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MIDI_api_responses.json
+[2026-03-25 04:37:05]   MIDI → ok | years=17 | ROIC≈17.0% | FCFm=4.7% | ND/EBITDA=n/a
+[2026-03-25 04:37:08] [216/202] Extracting SIMP (MCap: 9.145,77 B IDR)
+  [SIMP] → https://stockbit.com/symbol/SIMP/financials
+  [SIMP] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/SIMP_api_responses.json
+[2026-03-25 04:37:22]   SIMP → ok | years=16 | ROIC≈10.6% | FCFm=10.9% | ND/EBITDA=n/a
+[2026-03-25 04:37:25] [218/202] Extracting LSIP (MCap: 9.138,75 B IDR)
+  [LSIP] → https://stockbit.com/symbol/LSIP/financials
+  [LSIP] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/LSIP_api_responses.json
+[2026-03-25 04:37:41]   LSIP → ok | years=18 | ROIC≈13.5% | FCFm=46.9% | ND/EBITDA=n/a
+[2026-03-25 04:37:45] [220/202] Extracting BJBR (MCap: 8.469,76 B IDR)
+  [BJBR] → https://stockbit.com/symbol/BJBR/financials
+  [BJBR] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BJBR_api_responses.json
+[2026-03-25 04:37:59]   BJBR → ok | years=17 | ROIC≈1.1% | FCFm=46.5% | ND/EBITDA=n/a
+[2026-03-25 04:37:59]   Progress saved (111/202 complete)
+[2026-03-25 04:38:02] [222/202] Extracting BJTM (MCap: 8.408,68 B IDR)
+  [BJTM] → https://stockbit.com/symbol/BJTM/financials
+  [BJTM] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BJTM_api_responses.json
+[2026-03-25 04:38:15]   BJTM → ok | years=14 | ROIC≈1.5% | FCFm=-51.9% | ND/EBITDA=n/a
+[2026-03-25 04:38:18] [224/202] Extracting BTPS (MCap: 7.973,33 B IDR)
+  [BTPS] → https://stockbit.com/symbol/BTPS/financials
+  [BTPS] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BTPS_api_responses.json
+[2026-03-25 04:38:34]   BTPS → ok | years=9 | ROIC≈12.1% | FCFm=32.5% | ND/EBITDA=n/a
+[2026-03-25 04:38:38] [226/202] Extracting ABMM (MCap: 7.874,05 B IDR)
+  [ABMM] → https://stockbit.com/symbol/ABMM/financials
+  [ABMM] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ABMM_api_responses.json
+[2026-03-25 04:38:53]   ABMM → ok | years=15 | ROIC≈16.4% | FCFm=13.3% | ND/EBITDA=n/a
+[2026-03-25 04:38:56] [228/202] Extracting PNLF (MCap: 7.557,21 B IDR)
+  [PNLF] → https://stockbit.com/symbol/PNLF/financials
+  [PNLF] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/PNLF_api_responses.json
+[2026-03-25 04:39:10]   PNLF → ok | years=17 | ROIC≈1.7% | FCFm=34.1% | ND/EBITDA=n/a
+[2026-03-25 04:39:14] [230/202] Extracting GMFI (MCap: 7.240,44 B IDR)
+  [GMFI] → https://stockbit.com/symbol/GMFI/financials
+  [GMFI] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/GMFI_api_responses.json
+[2026-03-25 04:39:27]   GMFI → ok | years=9 | ROIC≈n/a | FCFm=2.4% | ND/EBITDA=n/a
+[2026-03-25 04:39:27]   Progress saved (116/202 complete)
+[2026-03-25 04:39:30] [232/202] Extracting TMAS (MCap: 7.131,44 B IDR)
+  [TMAS] → https://stockbit.com/symbol/TMAS/financials
+  [TMAS] DEBUG: 21 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/TMAS_api_responses.json
+[2026-03-25 04:39:45]   TMAS → ok | years=18 | ROIC≈17.5% | FCFm=12.3% | ND/EBITDA=n/a
+[2026-03-25 04:39:49] [234/202] Extracting OMED (MCap: 6.764,71 B IDR)
+  [OMED] → https://stockbit.com/symbol/OMED/financials
+  [OMED] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/OMED_api_responses.json
+[2026-03-25 04:40:01]   OMED → ok | years=7 | ROIC≈13.4% | FCFm=15.5% | ND/EBITDA=n/a
+[2026-03-25 04:40:05] [236/202] Extracting ACES (MCap: 6.539,99 B IDR)
+  [ACES] → https://stockbit.com/symbol/ACES/financials
+  [ACES] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ACES_api_responses.json
+[2026-03-25 04:40:17]   ACES → ok | years=17 | ROIC≈13.6% | FCFm=7.0% | ND/EBITDA=n/a
+[2026-03-25 04:40:20] [238/202] Extracting DMAS (MCap: 6.313,95 B IDR)
+  [DMAS] → https://stockbit.com/symbol/DMAS/financials
+  [DMAS] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/DMAS_api_responses.json
+[2026-03-25 04:40:33]   DMAS → ok | years=14 | ROIC≈12.1% | FCFm=-2.0% | ND/EBITDA=n/a
+[2026-03-25 04:40:36] [240/202] Extracting ERAA (MCap: 5.933,4 B IDR)
+  [ERAA] → https://stockbit.com/symbol/ERAA/financials
+  [ERAA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ERAA_api_responses.json
+[2026-03-25 04:40:49]   ERAA → ok | years=15 | ROIC≈12.4% | FCFm=2.2% | ND/EBITDA=n/a
+[2026-03-25 04:40:49]   Progress saved (121/202 complete)
+[2026-03-25 04:40:52] [242/202] Extracting SSIA (MCap: 5.787,46 B IDR)
+  [SSIA] → https://stockbit.com/symbol/SSIA/financials
+  [SSIA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/SSIA_api_responses.json
+[2026-03-25 04:41:05]   SSIA → ok | years=17 | ROIC≈5.6% | FCFm=5.4% | ND/EBITDA=n/a
+[2026-03-25 04:41:09] [244/202] Extracting SMRA (MCap: 5.612,91 B IDR)
+  [SMRA] → https://stockbit.com/symbol/SMRA/financials
+  [SMRA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/SMRA_api_responses.json
+[2026-03-25 04:41:21]   SMRA → ok | years=18 | ROIC≈6.6% | FCFm=9.3% | ND/EBITDA=n/a
+[2026-03-25 04:41:24] [246/202] Extracting SMDR (MCap: 5.600,46 B IDR)
+  [SMDR] → https://stockbit.com/symbol/SMDR/financials
+  [SMDR] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/SMDR_api_responses.json
+[2026-03-25 04:41:37]   SMDR → ok | years=17 | ROIC≈10.6% | FCFm=11.4% | ND/EBITDA=n/a
+[2026-03-25 04:41:40] [248/202] Extracting INET (MCap: 5.593,53 B IDR)
+  [INET] → https://stockbit.com/symbol/INET/financials
+  [INET] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/INET_api_responses.json
+[2026-03-25 04:41:52]   INET → ok | years=5 | ROIC≈0.6% | FCFm=-12.9% | ND/EBITDA=n/a
+[2026-03-25 04:41:56] [250/202] Extracting SINI (MCap: 5.531,5 B IDR)
+  [SINI] → https://stockbit.com/symbol/SINI/financials
+  [SINI] DEBUG: 21 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/SINI_api_responses.json
+[2026-03-25 04:42:09]   SINI → ok | years=7 | ROIC≈n/a | FCFm=17.3% | ND/EBITDA=n/a
+[2026-03-25 04:42:09]   Progress saved (126/202 complete)
+[2026-03-25 04:42:12] [252/202] Extracting LPKR (MCap: 5.459,15 B IDR)
+  [LPKR] → https://stockbit.com/symbol/LPKR/financials
+  [LPKR] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/LPKR_api_responses.json
+[2026-03-25 04:42:27]   LPKR → ok | years=18 | ROIC≈1.8% | FCFm=-20.7% | ND/EBITDA=n/a
+[2026-03-25 04:42:30] [254/202] Extracting KRAS (MCap: 5.416,99 B IDR)
+  [KRAS] → https://stockbit.com/symbol/KRAS/financials
+  [KRAS] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/KRAS_api_responses.json
+[2026-03-25 04:42:43]   KRAS → ok | years=18 | ROIC≈-34.1% | FCFm=6.6% | ND/EBITDA=n/a
+[2026-03-25 04:42:47] [256/202] Extracting EURO (MCap: 5.174,12 B IDR)
+  [EURO] → https://stockbit.com/symbol/EURO/financials
+  [EURO] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/EURO_api_responses.json
+[2026-03-25 04:43:01]   EURO → ok | years=5 | ROIC≈6.6% | FCFm=57.1% | ND/EBITDA=n/a
+[2026-03-25 04:43:04] [258/202] Extracting ELSA (MCap: 5.072,46 B IDR)
+  [ELSA] → https://stockbit.com/symbol/ELSA/financials
+  [ELSA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ELSA_api_responses.json
+[2026-03-25 04:43:17]   ELSA → ok | years=18 | ROIC≈13.5% | FCFm=8.6% | ND/EBITDA=n/a
+[2026-03-25 04:43:20] [260/202] Extracting ROCK (MCap: 5.051,85 B IDR)
+  [ROCK] → https://stockbit.com/symbol/ROCK/financials
+  [ROCK] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ROCK_api_responses.json
+[2026-03-25 04:43:33]   ROCK → ok | years=6 | ROIC≈1.4% | FCFm=40.3% | ND/EBITDA=n/a
+[2026-03-25 04:43:33]   Progress saved (131/202 complete)
+[2026-03-25 04:43:37] [262/202] Extracting BULL (MCap: 4.927,23 B IDR)
+  [BULL] → https://stockbit.com/symbol/BULL/financials
+  [BULL] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BULL_api_responses.json
+[2026-03-25 04:43:50]   BULL → ok | years=15 | ROIC≈8.6% | FCFm=10.6% | ND/EBITDA=n/a
+[2026-03-25 04:43:53] [264/202] Extracting NOBU (MCap: 4.524,46 B IDR)
+  [NOBU] → https://stockbit.com/symbol/NOBU/financials
+  [NOBU] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/NOBU_api_responses.json
+[2026-03-25 04:44:05]   NOBU → ok | years=14 | ROIC≈1.7% | FCFm=44.6% | ND/EBITDA=n/a
+[2026-03-25 04:44:09] [266/202] Extracting AGRO (MCap: 4.478,03 B IDR)
+  [AGRO] → https://stockbit.com/symbol/AGRO/financials
+  [AGRO] DEBUG: 18 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/AGRO_api_responses.json
+[2026-03-25 04:44:21]   AGRO → ok | years=18 | ROIC≈-5.4% | FCFm=30.9% | ND/EBITDA=n/a
+[2026-03-25 04:44:25] [268/202] Extracting MPMX (MCap: 4.386,96 B IDR)
+  [MPMX] → https://stockbit.com/symbol/MPMX/financials
+  [MPMX] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MPMX_api_responses.json
+[2026-03-25 04:44:38]   MPMX → ok | years=13 | ROIC≈9.3% | FCFm=4.3% | ND/EBITDA=n/a
+[2026-03-25 04:44:42] [270/202] Extracting TOBA (MCap: 4.335,14 B IDR)
+  [TOBA] → https://stockbit.com/symbol/TOBA/financials
+  [TOBA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/TOBA_api_responses.json
+[2026-03-25 04:44:54]   TOBA → ok | years=16 | ROIC≈-62.5% | FCFm=-1.3% | ND/EBITDA=n/a
+[2026-03-25 04:44:54]   Progress saved (136/202 complete)
+[2026-03-25 04:44:58] [272/202] Extracting LPPF (MCap: 4.222,98 B IDR)
+  [LPPF] → https://stockbit.com/symbol/LPPF/financials
+  [LPPF] DEBUG: 18 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/LPPF_api_responses.json
+[2026-03-25 04:45:11]   LPPF → ok | years=18 | ROIC≈265.8% | FCFm=27.5% | ND/EBITDA=n/a
+[2026-03-25 04:45:15] [274/202] Extracting WIIM (MCap: 4.084,25 B IDR)
+  [WIIM] → https://stockbit.com/symbol/WIIM/financials
+  [WIIM] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/WIIM_api_responses.json
+[2026-03-25 04:45:28]   WIIM → ok | years=14 | ROIC≈15.6% | FCFm=0.3% | ND/EBITDA=n/a
+[2026-03-25 04:45:32] [276/202] Extracting DKFT (MCap: 3.946,77 B IDR)
+  [DKFT] → https://stockbit.com/symbol/DKFT/financials
+  [DKFT] DEBUG: 21 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/DKFT_api_responses.json
+[2026-03-25 04:45:45]   DKFT → ok | years=18 | ROIC≈46.7% | FCFm=21.2% | ND/EBITDA=n/a
+[2026-03-25 04:45:48] [278/202] Extracting BBYB (MCap: 3.844,94 B IDR)
+  [BBYB] → https://stockbit.com/symbol/BBYB/financials
+  [BBYB] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BBYB_api_responses.json
+[2026-03-25 04:46:01]   BBYB → ok | years=11 | ROIC≈0.2% | FCFm=2.8% | ND/EBITDA=n/a
+[2026-03-25 04:46:05] [280/202] Extracting ASSA (MCap: 3.783,42 B IDR)
+  [ASSA] → https://stockbit.com/symbol/ASSA/financials
+  [ASSA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ASSA_api_responses.json
+[2026-03-25 04:46:19]   ASSA → ok | years=15 | ROIC≈18.7% | FCFm=-5.3% | ND/EBITDA=n/a
+[2026-03-25 04:46:19]   Progress saved (141/202 complete)
+[2026-03-25 04:46:22] [282/202] Extracting KIJA (MCap: 3.748,48 B IDR)
+  [KIJA] → https://stockbit.com/symbol/KIJA/financials
+  [KIJA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/KIJA_api_responses.json
+[2026-03-25 04:46:35]   KIJA → ok | years=18 | ROIC≈10.5% | FCFm=43.4% | ND/EBITDA=n/a
+[2026-03-25 04:46:39] [284/202] Extracting PYFA (MCap: 3.708,11 B IDR)
+  [PYFA] → https://stockbit.com/symbol/PYFA/financials
+  [PYFA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/PYFA_api_responses.json
+[2026-03-25 04:46:52]   PYFA → ok | years=17 | ROIC≈-18.0% | FCFm=-13.0% | ND/EBITDA=n/a
+[2026-03-25 04:46:55] [286/202] Extracting HEXA (MCap: 3.645,6 B IDR)
+  [HEXA] → https://stockbit.com/symbol/HEXA/financials
+  [HEXA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/HEXA_api_responses.json
+[2026-03-25 04:47:08]   HEXA → ok | years=17 | ROIC≈18.2% | FCFm=3.6% | ND/EBITDA=n/a
+[2026-03-25 04:47:12] [288/202] Extracting PBSA (MCap: 3.630 B IDR)
+  [PBSA] → https://stockbit.com/symbol/PBSA/financials
+  [PBSA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/PBSA_api_responses.json
+[2026-03-25 04:47:24]   PBSA → ok | years=10 | ROIC≈27.7% | FCFm=-6.1% | ND/EBITDA=n/a
+[2026-03-25 04:47:28] [290/202] Extracting GJTL (MCap: 3.624,19 B IDR)
+  [GJTL] → https://stockbit.com/symbol/GJTL/financials
+  [GJTL] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/GJTL_api_responses.json
+[2026-03-25 04:47:40]   GJTL → ok | years=17 | ROIC≈12.6% | FCFm=7.6% | ND/EBITDA=n/a
+[2026-03-25 04:47:40]   Progress saved (146/202 complete)
+[2026-03-25 04:47:44] [292/202] Extracting BWPT (MCap: 3.530,83 B IDR)
+  [BWPT] → https://stockbit.com/symbol/BWPT/financials
+  [BWPT] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BWPT_api_responses.json
+[2026-03-25 04:47:57]   BWPT → ok | years=18 | ROIC≈n/a | FCFm=17.5% | ND/EBITDA=n/a
+[2026-03-25 04:48:00] [294/202] Extracting TRIN (MCap: 3.504,62 B IDR)
+  [TRIN] → https://stockbit.com/symbol/TRIN/financials
+  [TRIN] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/TRIN_api_responses.json
+[2026-03-25 04:48:12]   TRIN → ok | years=6 | ROIC≈-47.9% | FCFm=9.1% | ND/EBITDA=n/a
+[2026-03-25 04:48:16] [296/202] Extracting GOLF (MCap: 3.410,18 B IDR)
+  [GOLF] → https://stockbit.com/symbol/GOLF/financials
+  [GOLF] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/GOLF_api_responses.json
+[2026-03-25 04:48:29]   GOLF → ok | years=4 | ROIC≈0.8% | FCFm=-145.0% | ND/EBITDA=n/a
+[2026-03-25 04:48:32] [298/202] Extracting APLN (MCap: 3.404,9 B IDR)
+  [APLN] → https://stockbit.com/symbol/APLN/financials
+  [APLN] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/APLN_api_responses.json
+[2026-03-25 04:48:45]   APLN → ok | years=16 | ROIC≈5.6% | FCFm=25.1% | ND/EBITDA=n/a
+[2026-03-25 04:48:48] [300/202] Extracting CBRE (MCap: 3.403,55 B IDR)
+  [CBRE] → https://stockbit.com/symbol/CBRE/financials
+  [CBRE] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/CBRE_api_responses.json
+[2026-03-25 04:49:01]   CBRE → ok | years=6 | ROIC≈-0.6% | FCFm=-274.4% | ND/EBITDA=n/a
+[2026-03-25 04:49:01]   Progress saved (151/202 complete)
+[2026-03-25 04:49:05] [302/202] Extracting TOTL (MCap: 3.392,95 B IDR)
+  [TOTL] → https://stockbit.com/symbol/TOTL/financials
+  [TOTL] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/TOTL_api_responses.json
+[2026-03-25 04:49:20]   TOTL → ok | years=18 | ROIC≈31.2% | FCFm=9.4% | ND/EBITDA=n/a
+[2026-03-25 04:49:23] [304/202] Extracting RALS (MCap: 3.306,74 B IDR)
+  [RALS] → https://stockbit.com/symbol/RALS/financials
+  [RALS] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/RALS_api_responses.json
+[2026-03-25 04:49:36]   RALS → ok | years=17 | ROIC≈8.8% | FCFm=21.1% | ND/EBITDA=n/a
+[2026-03-25 04:49:40] [306/202] Extracting CPRO (MCap: 3.216,91 B IDR)
+  [CPRO] → https://stockbit.com/symbol/CPRO/financials
+  [CPRO] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/CPRO_api_responses.json
+[2026-03-25 04:49:52]   CPRO → ok | years=17 | ROIC≈9.0% | FCFm=6.1% | ND/EBITDA=n/a
+[2026-03-25 04:49:55] [308/202] Extracting MNCN (MCap: 3.100,26 B IDR)
+  [MNCN] → https://stockbit.com/symbol/MNCN/financials
+  [MNCN] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MNCN_api_responses.json
+[2026-03-25 04:50:08]   MNCN → ok | years=17 | ROIC≈5.1% | FCFm=2.5% | ND/EBITDA=n/a
+[2026-03-25 04:50:12] [310/202] Extracting KEEN (MCap: 3.079,7 B IDR)
+  [KEEN] → https://stockbit.com/symbol/KEEN/financials
+  [KEEN] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/KEEN_api_responses.json
+[2026-03-25 04:50:24]   KEEN → ok | years=7 | ROIC≈3.9% | FCFm=13.7% | ND/EBITDA=n/a
+[2026-03-25 04:50:24]   Progress saved (156/202 complete)
+[2026-03-25 04:50:28] [312/202] Extracting NETV (MCap: 2.977,96 B IDR)
+  [NETV] → https://stockbit.com/symbol/NETV/financials
+  [NETV] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/NETV_api_responses.json
+[2026-03-25 04:50:40]   NETV → ok | years=7 | ROIC≈-11.6% | FCFm=-247.4% | ND/EBITDA=n/a
+[2026-03-25 04:50:44] [314/202] Extracting SOCI (MCap: 2.936,54 B IDR)
+  [SOCI] → https://stockbit.com/symbol/SOCI/financials
+  [SOCI] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/SOCI_api_responses.json
+[2026-03-25 04:50:57]   SOCI → ok | years=13 | ROIC≈1.9% | FCFm=-8.2% | ND/EBITDA=n/a
+[2026-03-25 04:51:01] [316/202] Extracting HUMI (MCap: 2.926,13 B IDR)
+  [HUMI] → https://stockbit.com/symbol/HUMI/financials
+  [HUMI] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/HUMI_api_responses.json
+[2026-03-25 04:51:14]   HUMI → ok | years=5 | ROIC≈7.5% | FCFm=-2.9% | ND/EBITDA=n/a
+[2026-03-25 04:51:18] [318/202] Extracting DWGL (MCap: 2.886,88 B IDR)
+  [DWGL] → https://stockbit.com/symbol/DWGL/financials
+  [DWGL] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/DWGL_api_responses.json
+[2026-03-25 04:51:31]   DWGL → ok | years=10 | ROIC≈28.2% | FCFm=6.3% | ND/EBITDA=n/a
+[2026-03-25 04:51:34] [320/202] Extracting BGTG (MCap: 2.876,52 B IDR)
+  [BGTG] → https://stockbit.com/symbol/BGTG/financials
+  [BGTG] DEBUG: 21 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BGTG_api_responses.json
+[2026-03-25 04:51:48]   BGTG → ok | years=12 | ROIC≈2.5% | FCFm=16.8% | ND/EBITDA=n/a
+[2026-03-25 04:51:48]   Progress saved (161/202 complete)
+[2026-03-25 04:51:52] [322/202] Extracting MARK (MCap: 2.812 B IDR)
+  [MARK] → https://stockbit.com/symbol/MARK/financials
+  [MARK] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MARK_api_responses.json
+[2026-03-25 04:52:04]   MARK → ok | years=9 | ROIC≈33.3% | FCFm=36.4% | ND/EBITDA=n/a
+[2026-03-25 04:52:08] [324/202] Extracting INDS (MCap: 2.795,62 B IDR)
+  [INDS] → https://stockbit.com/symbol/INDS/financials
+  [INDS] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/INDS_api_responses.json
+[2026-03-25 04:52:22]   INDS → ok | years=17 | ROIC≈n/a | FCFm=7.8% | ND/EBITDA=n/a
+[2026-03-25 04:52:25] [326/202] Extracting MBSS (MCap: 2.765,04 B IDR)
+  [MBSS] → https://stockbit.com/symbol/MBSS/financials
+  [MBSS] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MBSS_api_responses.json
+[2026-03-25 04:52:37]   MBSS → ok | years=16 | ROIC≈8.3% | FCFm=32.9% | ND/EBITDA=n/a
+[2026-03-25 04:52:41] [328/202] Extracting PACK (MCap: 2.626,18 B IDR)
+  [PACK] → https://stockbit.com/symbol/PACK/financials
+  [PACK] DEBUG: 21 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/PACK_api_responses.json
+[2026-03-25 04:52:54]   PACK → ok | years=5 | ROIC≈1.6% | FCFm=8.0% | ND/EBITDA=n/a
+[2026-03-25 04:52:57] [330/202] Extracting PSKT (MCap: 2.546,4 B IDR)
+  [PSKT] → https://stockbit.com/symbol/PSKT/financials
+  [PSKT] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/PSKT_api_responses.json
+[2026-03-25 04:53:12]   PSKT → ok | years=12 | ROIC≈-3.9% | FCFm=-10.4% | ND/EBITDA=n/a
+[2026-03-25 04:53:12]   Progress saved (166/202 complete)
+[2026-03-25 04:53:15] [332/202] Extracting MSJA (MCap: 2.435,29 B IDR)
+  [MSJA] → https://stockbit.com/symbol/MSJA/financials
+  [MSJA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MSJA_api_responses.json
+[2026-03-25 04:53:28]   MSJA → ok | years=5 | ROIC≈6.4% | FCFm=4.1% | ND/EBITDA=n/a
+[2026-03-25 04:53:31] [334/202] Extracting MGRO (MCap: 2.434,8 B IDR)
+  [MGRO] → https://stockbit.com/symbol/MGRO/financials
+  [MGRO] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MGRO_api_responses.json
+[2026-03-25 04:53:44]   MGRO → ok | years=8 | ROIC≈-4.6% | FCFm=-7.6% | ND/EBITDA=n/a
+[2026-03-25 04:53:47] [336/202] Extracting IATA (MCap: 2.376,96 B IDR)
+  [IATA] → https://stockbit.com/symbol/IATA/financials
+  [IATA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/IATA_api_responses.json
+[2026-03-25 04:54:00]   IATA → ok | years=17 | ROIC≈5.8% | FCFm=11.9% | ND/EBITDA=n/a
+[2026-03-25 04:54:03] [338/202] Extracting ITMA (MCap: 2.327,79 B IDR)
+  [ITMA] → https://stockbit.com/symbol/ITMA/financials
+  [ITMA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ITMA_api_responses.json
+[2026-03-25 04:54:16]   ITMA → ok | years=16 | ROIC≈0.9% | FCFm=n/a | ND/EBITDA=n/a
+[2026-03-25 04:54:19] [340/202] Extracting MINA (MCap: 2.323,12 B IDR)
+  [MINA] → https://stockbit.com/symbol/MINA/financials
+  [MINA] DEBUG: 21 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MINA_api_responses.json
+[2026-03-25 04:54:32]   MINA → ok | years=9 | ROIC≈-6.1% | FCFm=0.4% | ND/EBITDA=n/a
+[2026-03-25 04:54:32]   Progress saved (171/202 complete)
+[2026-03-25 04:54:36] [342/202] Extracting UDNG (MCap: 2.248,8 B IDR)
+  [UDNG] → https://stockbit.com/symbol/UDNG/financials
+  [UDNG] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/UDNG_api_responses.json
+[2026-03-25 04:54:48]   UDNG → ok | years=4 | ROIC≈-6.6% | FCFm=-388.0% | ND/EBITDA=n/a
+[2026-03-25 04:54:51] [344/202] Extracting WINS (MCap: 2.230,49 B IDR)
+  [WINS] → https://stockbit.com/symbol/WINS/financials
+  [WINS] DEBUG: 21 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/WINS_api_responses.json
+[2026-03-25 04:55:08]   WINS → ok | years=17 | ROIC≈12.7% | FCFm=12.1% | ND/EBITDA=n/a
+[2026-03-25 04:55:12] [346/202] Extracting PKPK (MCap: 2.184 B IDR)
+  [PKPK] → https://stockbit.com/symbol/PKPK/financials
+  [PKPK] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/PKPK_api_responses.json
+[2026-03-25 04:55:26]   PKPK → ok | years=18 | ROIC≈17.9% | FCFm=3.1% | ND/EBITDA=n/a
+[2026-03-25 04:55:30] [348/202] Extracting PPRO (MCap: 2.158,65 B IDR)
+  [PPRO] → https://stockbit.com/symbol/PPRO/financials
+  [PPRO] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/PPRO_api_responses.json
+[2026-03-25 04:55:43]   PPRO → ok | years=12 | ROIC≈-46.3% | FCFm=-191.7% | ND/EBITDA=n/a
+[2026-03-25 04:55:46] [350/202] Extracting IPCC (MCap: 2.154,79 B IDR)
+  [IPCC] → https://stockbit.com/symbol/IPCC/financials
+  [IPCC] DEBUG: 21 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/IPCC_api_responses.json
+[2026-03-25 04:56:00]   IPCC → ok | years=8 | ROIC≈16.6% | FCFm=43.1% | ND/EBITDA=n/a
+[2026-03-25 04:56:00]   Progress saved (176/202 complete)
+[2026-03-25 04:56:03] [352/202] Extracting DGWG (MCap: 2.117,65 B IDR)
+  [DGWG] → https://stockbit.com/symbol/DGWG/financials
+  [DGWG] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/DGWG_api_responses.json
+[2026-03-25 04:56:16]   DGWG → ok | years=3 | ROIC≈2.5% | FCFm=n/a | ND/EBITDA=n/a
+[2026-03-25 04:56:19] [354/202] Extracting MDIA (MCap: 2.117,64 B IDR)
+  [MDIA] → https://stockbit.com/symbol/MDIA/financials
+  [MDIA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MDIA_api_responses.json
+[2026-03-25 04:56:33]   MDIA → ok | years=12 | ROIC≈-95.2% | FCFm=-2.4% | ND/EBITDA=n/a
+[2026-03-25 04:56:36] [356/202] Extracting BEEF (MCap: 2.111,26 B IDR)
+  [BEEF] → https://stockbit.com/symbol/BEEF/financials
+  [BEEF] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BEEF_api_responses.json
+[2026-03-25 04:56:51]   BEEF → ok | years=7 | ROIC≈39.4% | FCFm=-14.5% | ND/EBITDA=n/a
+[2026-03-25 04:56:55] [358/202] Extracting BMTR (MCap: 2.089,58 B IDR)
+  [BMTR] → https://stockbit.com/symbol/BMTR/financials
+  [BMTR] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/BMTR_api_responses.json
+[2026-03-25 04:57:08]   BMTR → ok | years=17 | ROIC≈3.1% | FCFm=n/a | ND/EBITDA=n/a
+[2026-03-25 04:57:12] [360/202] Extracting LUCY (MCap: 2.067,67 B IDR)
+  [LUCY] → https://stockbit.com/symbol/LUCY/financials
+  [LUCY] DEBUG: 21 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/LUCY_api_responses.json
+[2026-03-25 04:57:25]   LUCY → ok | years=6 | ROIC≈-19.7% | FCFm=-10.2% | ND/EBITDA=n/a
+[2026-03-25 04:57:25]   Progress saved (181/202 complete)
+[2026-03-25 04:57:29] [362/202] Extracting TPMA (MCap: 2.051,84 B IDR)
+  [TPMA] → https://stockbit.com/symbol/TPMA/financials
+  [TPMA] DEBUG: 18 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/TPMA_api_responses.json
+[2026-03-25 04:57:41]   TPMA → no_data: Could not extract financial data — page structure may have changed or login/Pro required.
+[2026-03-25 04:57:45] [364/202] Extracting DOID (MCap: 1.943,36 B IDR)
+  [DOID] → https://stockbit.com/symbol/DOID/financials
+  [DOID] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/DOID_api_responses.json
+[2026-03-25 04:58:00]   DOID → ok | years=17 | ROIC≈-34.0% | FCFm=4.9% | ND/EBITDA=n/a
+[2026-03-25 04:58:03] [366/202] Extracting PTPP (MCap: 1.859,97 B IDR)
+  [PTPP] → https://stockbit.com/symbol/PTPP/financials
+  [PTPP] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/PTPP_api_responses.json
+[2026-03-25 04:58:16]   PTPP → ok | years=17 | ROIC≈0.7% | FCFm=0.7% | ND/EBITDA=n/a
+[2026-03-25 04:58:20] [368/202] Extracting ASLI (MCap: 1.750 B IDR)
+  [ASLI] → https://stockbit.com/symbol/ASLI/financials
+  [ASLI] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ASLI_api_responses.json
+[2026-03-25 04:58:33]   ASLI → ok | years=5 | ROIC≈2.7% | FCFm=-16.6% | ND/EBITDA=n/a
+[2026-03-25 04:58:37] [370/202] Extracting ELTY (MCap: 1.740,88 B IDR)
+  [ELTY] → https://stockbit.com/symbol/ELTY/financials
+  [ELTY] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ELTY_api_responses.json
+[2026-03-25 04:58:50]   ELTY → ok | years=18 | ROIC≈-0.7% | FCFm=5.3% | ND/EBITDA=n/a
+[2026-03-25 04:58:50]   Progress saved (186/202 complete)
+[2026-03-25 04:58:53] [372/202] Extracting VISI (MCap: 1.722 B IDR)
+  [VISI] → https://stockbit.com/symbol/VISI/financials
+  [VISI] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/VISI_api_responses.json
+[2026-03-25 04:59:06]   VISI → ok | years=5 | ROIC≈3.2% | FCFm=-19.9% | ND/EBITDA=n/a
+[2026-03-25 04:59:09] [374/202] Extracting SPTO (MCap: 1.714,5 B IDR)
+  [SPTO] → https://stockbit.com/symbol/SPTO/financials
+  [SPTO] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/SPTO_api_responses.json
+[2026-03-25 04:59:22]   SPTO → ok | years=8 | ROIC≈13.3% | FCFm=11.0% | ND/EBITDA=n/a
+[2026-03-25 04:59:25] [376/202] Extracting UCID (MCap: 1.704,19 B IDR)
+  [UCID] → https://stockbit.com/symbol/UCID/financials
+  [UCID] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/UCID_api_responses.json
+[2026-03-25 04:59:39]   UCID → ok | years=8 | ROIC≈-25.8% | FCFm=4.4% | ND/EBITDA=n/a
+[2026-03-25 04:59:42] [378/202] Extracting ERAL (MCap: 1.680,75 B IDR)
+  [ERAL] → https://stockbit.com/symbol/ERAL/financials
+  [ERAL] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/ERAL_api_responses.json
+[2026-03-25 04:59:54]   ERAL → ok | years=5 | ROIC≈12.3% | FCFm=6.0% | ND/EBITDA=n/a
+[2026-03-25 04:59:57] [380/202] Extracting PPRE (MCap: 1.676,78 B IDR)
+  [PPRE] → https://stockbit.com/symbol/PPRE/financials
+  [PPRE] DEBUG: 21 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/PPRE_api_responses.json
+[2026-03-25 05:00:10]   PPRE → ok | years=9 | ROIC≈5.4% | FCFm=12.5% | ND/EBITDA=n/a
+[2026-03-25 05:00:10]   Progress saved (191/202 complete)
+[2026-03-25 05:00:14] [382/202] Extracting KKGI (MCap: 1.630 B IDR)
+  [KKGI] → https://stockbit.com/symbol/KKGI/financials
+  [KKGI] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/KKGI_api_responses.json
+[2026-03-25 05:00:28]   KKGI → ok | years=17 | ROIC≈25.0% | FCFm=15.5% | ND/EBITDA=n/a
+[2026-03-25 05:00:32] [384/202] Extracting OASA (MCap: 1.586,81 B IDR)
+  [OASA] → https://stockbit.com/symbol/OASA/financials
+  [OASA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/OASA_api_responses.json
+[2026-03-25 05:00:44]   OASA → ok | years=10 | ROIC≈-10.5% | FCFm=96.0% | ND/EBITDA=n/a
+[2026-03-25 05:00:48] [386/202] Extracting TEBE (MCap: 1.477,75 B IDR)
+  [TEBE] → https://stockbit.com/symbol/TEBE/financials
+  [TEBE] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/TEBE_api_responses.json
+[2026-03-25 05:01:00]   TEBE → ok | years=8 | ROIC≈10.9% | FCFm=39.2% | ND/EBITDA=n/a
+[2026-03-25 05:01:03] [388/202] Extracting FUTR (MCap: 1.459,82 B IDR)
+  [FUTR] → https://stockbit.com/symbol/FUTR/financials
+  [FUTR] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/FUTR_api_responses.json
+[2026-03-25 05:01:16]   FUTR → ok | years=3 | ROIC≈2.5% | FCFm=22.5% | ND/EBITDA=n/a
+[2026-03-25 05:01:20] [390/202] Extracting FOLK (MCap: 1.440,16 B IDR)
+  [FOLK] → https://stockbit.com/symbol/FOLK/financials
+  [FOLK] DEBUG: 21 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/FOLK_api_responses.json
+[2026-03-25 05:01:33]   FOLK → ok | years=5 | ROIC≈-30.3% | FCFm=-28.6% | ND/EBITDA=n/a
+[2026-03-25 05:01:33]   Progress saved (196/202 complete)
+[2026-03-25 05:01:36] [392/202] Extracting MLPL (MCap: 1.427,09 B IDR)
+  [MLPL] → https://stockbit.com/symbol/MLPL/financials
+  [MLPL] DEBUG: 21 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/MLPL_api_responses.json
+[2026-03-25 05:01:50]   MLPL → ok | years=18 | ROIC≈-2.7% | FCFm=2.8% | ND/EBITDA=n/a
+[2026-03-25 05:01:54] [394/202] Extracting DILD (MCap: 1.316,46 B IDR)
+  [DILD] → https://stockbit.com/symbol/DILD/financials
+  [DILD] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/DILD_api_responses.json
+[2026-03-25 05:02:07]   DILD → ok | years=18 | ROIC≈3.9% | FCFm=4.4% | ND/EBITDA=n/a
+[2026-03-25 05:02:11] [396/202] Extracting JGLE (MCap: 1.309,75 B IDR)
+  [JGLE] → https://stockbit.com/symbol/JGLE/financials
+  [JGLE] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/JGLE_api_responses.json
+[2026-03-25 05:02:25]   JGLE → ok | years=11 | ROIC≈-4.3% | FCFm=-4.2% | ND/EBITDA=n/a
+[2026-03-25 05:02:28] [398/202] Extracting NRCA (MCap: 1.248,13 B IDR)
+  [NRCA] → https://stockbit.com/symbol/NRCA/financials
+  [NRCA] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/NRCA_api_responses.json
+[2026-03-25 05:02:40]   NRCA → ok | years=13 | ROIC≈6.8% | FCFm=1.6% | ND/EBITDA=n/a
+[2026-03-25 05:02:44] [400/202] Extracting AYAM (MCap: 1.200 B IDR)
+  [AYAM] → https://stockbit.com/symbol/AYAM/financials
+  [AYAM] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/AYAM_api_responses.json
+[2026-03-25 05:02:56]   AYAM → ok | years=5 | ROIC≈3.7% | FCFm=-8.1% | ND/EBITDA=n/a
+[2026-03-25 05:02:56]   Progress saved (201/202 complete)
+[2026-03-25 05:03:00] [402/202] Extracting PADI (MCap: 1.051,57 B IDR)
+  [PADI] → https://stockbit.com/symbol/PADI/financials
+  [PADI] DEBUG: 19 API responses captured → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/screenshots/PADI_api_responses.json
+[2026-03-25 05:03:13]   PADI → ok | years=16 | ROIC≈1.1% | FCFm=-2.8% | ND/EBITDA=n/a
+[2026-03-25 05:03:13]   Progress saved (202/202 complete)
+[2026-03-25 05:03:15] 
+[2026-03-25 05:03:15] ─── Extraction complete ───────────────────────────────────
+[2026-03-25 05:03:15]   OK       : 200
+[2026-03-25 05:03:15]   No data  : 2
+[2026-03-25 05:03:15]   Errors   : 2
+[2026-03-25 05:03:15]   JSON     → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/results.json
+[2026-03-25 05:03:15]   CSV      → /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/gate2_summary.csv
+[2026-03-25 05:03:15]   Error log→ /Users/ndriyo/Documents/Code/Stoiq/src/stockbit-extract/output/errors.json
+[2026-03-25 05:03:15] ──────────────────────────────────────────────────────────
+[2026-03-25 05:03:15] 
+[2026-03-25 05:03:15] Failed stocks (re-run after fixing issues):
+[2026-03-25 05:03:15]   AALI: Could not extract financial data — page structure may have changed or login/Pro required.
+[2026-03-25 05:03:15]   TPMA: Could not extract financial data — page structure may have changed or login/Pro required.

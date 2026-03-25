@@ -1,0 +1,12 @@
+[
+  {
+    "symbol": "AALI",
+    "status": "no_data",
+    "error": "Could not extract financial data — page structure may have changed or login/Pro required."
+  },
+  {
+    "symbol": "TPMA",
+    "status": "no_data",
+    "error": "Could not extract financial data — page structure may have changed or login/Pro required."
+  }
+]

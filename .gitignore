@@ -5,7 +5,7 @@
 node_modules/
 
 # Extraction outputs (large, generated files)
-src/stockbit-extract/output/
+src/stockbit-extract/output/screenshots/
 
 # macOS
 .DS_Store
